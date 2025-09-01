@@ -1,0 +1,133 @@
+[debug] [2025-09-01T15:08:53.720Z] ----------------------------------------------------------------------
+[debug] [2025-09-01T15:08:53.721Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\ronen\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
+[debug] [2025-09-01T15:08:53.721Z] CLI Version:   14.15.1
+[debug] [2025-09-01T15:08:53.721Z] Platform:      win32
+[debug] [2025-09-01T15:08:53.722Z] Node Version:  v22.19.0
+[debug] [2025-09-01T15:08:53.722Z] Time:          Mon Sep 01 2025 18:08:53 GMT+0300 (Israel Daylight Time)
+[debug] [2025-09-01T15:08:53.722Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-01T15:08:53.834Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-01T15:08:53.835Z] > authorizing via signed-in user (ronen@chamama.org)
+[debug] [2025-09-01T15:08:53.872Z] openjdk version "17.0.11" 2024-04-16 LTS
+OpenJDK Runtime Environment Zulu17.50+19-CA (build 17.0.11+9-LTS)
+OpenJDK 64-Bit Server VM Zulu17.50+19-CA (build 17.0.11+9-LTS, mixed mode, sharing)
+
+[debug] [2025-09-01T15:08:53.894Z] Parsed Java major version: 17
+[info] i  emulators: Starting emulators: auth, functions, firestore, storage, extensions {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth, functions, firestore, storage, extensions"}}
+[debug] [2025-09-01T15:08:53.896Z] Checked if tokens are valid: true, expires at: 1756740802312
+[debug] [2025-09-01T15:08:53.896Z] Checked if tokens are valid: true, expires at: 1756740802312
+[debug] [2025-09-01T15:08:53.896Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/chamama-forms [none]
+[debug] [2025-09-01T15:08:54.881Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/chamama-forms 200
+[debug] [2025-09-01T15:08:54.881Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/chamama-forms {"projectNumber":"957005949796","projectId":"chamama-forms","lifecycleState":"ACTIVE","name":"Chamama Forms","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-09-01T13:06:27.837811Z","parent":{"type":"organization","id":"376008015732"}}
+[debug] [2025-09-01T15:08:54.889Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-09-01T15:08:54.889Z] [auth] Authentication Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-09-01T15:08:54.890Z] [firestore] Firestore Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-09-01T15:08:54.890Z] [firestore.websocket] websocket server for firestore only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-09-01T15:08:54.890Z] [storage] Storage Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-09-01T15:08:54.890Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"storage":[{"address":"127.0.0.1","family":"IPv4","port":9199}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2025-09-01T15:08:54.892Z] [hub] writing locator at C:\Users\ronen\AppData\Local\Temp\hub-chamama-forms.json
+[debug] [2025-09-01T15:08:54.896Z] [Extensions] Started Extensions emulator, this is a noop.
+[debug] [2025-09-01T15:08:54.898Z] [functions] Functions Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-09-01T15:08:54.898Z] [eventarc] Eventarc Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-09-01T15:08:54.898Z] [tasks] Cloud Tasks Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-09-01T15:08:54.898Z] late-assigned ports for functions and eventarc emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"storage":[{"address":"127.0.0.1","family":"IPv4","port":9199}],"functions":[{"address":"127.0.0.1","family":"IPv4","port":5001}],"eventarc":[{"address":"127.0.0.1","family":"IPv4","port":9299}],"tasks":[{"address":"127.0.0.1","family":"IPv4","port":9499}]},"metadata":{"message":"late-assigned ports for functions and eventarc emulators"}}
+[warn] !  functions: The following emulators are not running, calls to these services from the Functions emulator will affect production: apphosting, database, hosting, pubsub, dataconnect {"metadata":{"emulator":{"name":"functions"},"message":"The following emulators are not running, calls to these services from the Functions emulator will affect production: \u001b[1mapphosting, database, hosting, pubsub, dataconnect\u001b[22m"}}
+[debug] [2025-09-01T15:08:54.906Z] defaultcredentials: writing to file C:\Users\ronen\AppData\Roaming\firebase\ronen_chamama_org_application_default_credentials.json
+[debug] [2025-09-01T15:08:54.907Z] Setting GAC to C:\Users\ronen\AppData\Roaming\firebase\ronen_chamama_org_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\ronen\\AppData\\Roaming\\firebase\\ronen_chamama_org_application_default_credentials.json"}}
+[debug] [2025-09-01T15:08:54.907Z] Checked if tokens are valid: true, expires at: 1756740802312
+[debug] [2025-09-01T15:08:54.907Z] Checked if tokens are valid: true, expires at: 1756740802312
+[debug] [2025-09-01T15:08:54.907Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/chamama-forms/adminSdkConfig [none]
+[debug] [2025-09-01T15:08:55.225Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/chamama-forms/adminSdkConfig 200
+[debug] [2025-09-01T15:08:55.225Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/chamama-forms/adminSdkConfig {"projectId":"chamama-forms","storageBucket":"chamama-forms.firebasestorage.app"}
+[debug] [2025-09-01T15:08:55.235Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-09-01T15:08:55.235Z] Ignoring unsupported arg: single_project_mode_error {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: single_project_mode_error"}}
+[debug] [2025-09-01T15:08:55.235Z] Starting Firestore Emulator with command {"binary":"java","args":["-Dgoogle.cloud_firestore.debug_log_level=FINE","-Duser.language=en","-jar","C:\\Users\\ronen\\.cache\\firebase\\emulators\\cloud-firestore-emulator-v1.19.8.jar","--host","127.0.0.1","--port",8080,"--websocket_port",9150,"--project_id","chamama-forms","--rules","C:\\hamama-forms-clean\\firestore.rules","--single_project_mode",true,"--functions_emulator","127.0.0.1:5001"],"optionalArgs":["port","webchannel_port","host","rules","websocket_port","functions_emulator","seed_from_export","project_id","single_project_mode"],"joinArgs":false,"shell":false,"port":8080} {"metadata":{"emulator":{"name":"firestore"},"message":"Starting Firestore Emulator with command {\"binary\":\"java\",\"args\":[\"-Dgoogle.cloud_firestore.debug_log_level=FINE\",\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\ronen\\\\.cache\\\\firebase\\\\emulators\\\\cloud-firestore-emulator-v1.19.8.jar\",\"--host\",\"127.0.0.1\",\"--port\",8080,\"--websocket_port\",9150,\"--project_id\",\"chamama-forms\",\"--rules\",\"C:\\\\hamama-forms-clean\\\\firestore.rules\",\"--single_project_mode\",true,\"--functions_emulator\",\"127.0.0.1:5001\"],\"optionalArgs\":[\"port\",\"webchannel_port\",\"host\",\"rules\",\"websocket_port\",\"functions_emulator\",\"seed_from_export\",\"project_id\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":8080}"}}
+[info] i  firestore: Firestore Emulator logging to firestore-debug.log {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator logging to \u001b[1mfirestore-debug.log\u001b[22m"}}
+[debug] [2025-09-01T15:08:55.881Z] Sep 01, 2025 6:08:55 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketServer start
+INFO: Started WebSocket server on ws://127.0.0.1:9150
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Sep 01, 2025 6:08:55 PM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketServer start\r\nINFO: Started WebSocket server on ws://127.0.0.1:9150\r\n"}}
+[debug] [2025-09-01T15:08:55.920Z] API endpoint: http://127.0.0.1:8080
+ {"metadata":{"emulator":{"name":"firestore"},"message":"API endpoint: http://127.0.0.1:8080\n"}}
+[debug] [2025-09-01T15:08:55.921Z] If you are using a library that supports the FIRESTORE_EMULATOR_HOST environment variable, run:
+
+   export FIRESTORE_EMULATOR_HOST=127.0.0.1:8080
+
+If you are running a Firestore in Datastore Mode project, run:
+
+   export DATASTORE_EMULATOR_HOST=127.0.0.1:8080
+
+Note: Support for Datastore Mode is in preview. If you encounter any bugs please file at https://github.com/firebase/firebase-tools/issues.
+Dev App Server is now running.
+
+ {"metadata":{"emulator":{"name":"firestore"},"message":"If you are using a library that supports the FIRESTORE_EMULATOR_HOST environment variable, run:\r\n\n   export FIRESTORE_EMULATOR_HOST=127.0.0.1:8080\n\nIf you are running a Firestore in Datastore Mode project, run:\r\n\n   export DATASTORE_EMULATOR_HOST=127.0.0.1:8080\n\nNote: Support for Datastore Mode is in preview. If you encounter any bugs please file at https://github.com/firebase/firebase-tools/issues.\r\nDev App Server is now running.\n\r\n"}}
+[info] +  firestore: Firestore Emulator UI websocket is running on 9150. {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator UI websocket is running on 9150."}}
+[debug] [2025-09-01T15:08:59.454Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"storage"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-09-01T15:08:59.858Z] Temp file directory for storage emulator: C:\Users\ronen\AppData\Local\Temp/firebase/storage/blobs {"metadata":{"emulator":{"name":"storage"},"message":"Temp file directory for storage emulator: C:\\Users\\ronen\\AppData\\Local\\Temp/firebase/storage/blobs"}}
+[debug] [2025-09-01T15:08:59.864Z] [Extensions] Connecting Extensions emulator, this is a noop.
+[info] i  functions: Watching "C:\hamama-forms-clean\functions" for Cloud Functions... {"metadata":{"emulator":{"name":"functions"},"message":"Watching \"C:\\hamama-forms-clean\\functions\" for Cloud Functions..."}}
+[debug] [2025-09-01T15:08:59.867Z] Validating nodejs source
+[debug] [2025-09-01T15:09:00.219Z] > [functions] package.json contents: {
+  "name": "functions",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "serve": "npm run build && firebase emulators:start --only functions",
+    "shell": "npm run build && firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "22"
+  },
+  "main": "lib/index.js",
+  "dependencies": {
+    "firebase-admin": "^12.6.0",
+    "firebase-functions": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "firebase-functions-test": "^3.1.0",
+    "typescript": "^5.9.2"
+  },
+  "private": true
+}
+[debug] [2025-09-01T15:09:00.219Z] Building nodejs source
+[debug] [2025-09-01T15:09:00.219Z] Failed to find version of module node: reached end of search path C:\hamama-forms-clean\functions\node_modules
+[info] +  functions: Using node@22 from host. 
+[debug] [2025-09-01T15:09:00.221Z] Could not find functions.yaml. Must use http discovery
+[debug] [2025-09-01T15:09:00.225Z] Found firebase-functions binary at 'C:\hamama-forms-clean\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8360
+
+[debug] [2025-09-01T15:09:00.536Z] Got response from /__/functions.yaml {"endpoints":{"submitForm":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"httpsTrigger":{},"entryPoint":"submitForm"}},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[debug] [2025-09-01T15:09:04.559Z] defaultcredentials: writing to file C:\Users\ronen\AppData\Roaming\firebase\ronen_chamama_org_application_default_credentials.json
+[debug] [2025-09-01T15:09:04.559Z] Setting GAC to C:\Users\ronen\AppData\Roaming\firebase\ronen_chamama_org_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\ronen\\AppData\\Roaming\\firebase\\ronen_chamama_org_application_default_credentials.json"}}
+[info] +  functions: Loaded functions definitions from source: submitForm. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: submitForm."}}
+[info] +  functions[us-central1-submitForm]: http function initialized (http://127.0.0.1:5001/chamama-forms/us-central1/submitForm). {"metadata":{"emulator":{"name":"functions"},"message":"\u001b[1mhttp\u001b[22m function initialized (http://127.0.0.1:5001/chamama-forms/us-central1/submitForm)."}}
+[debug] [2025-09-01T15:09:04.563Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌────────────────┬────────────────┬──────────────────────────────────┐
+│ Emulator       │ Host:Port      │ View in Emulator UI              │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Authentication │ 127.0.0.1:9099 │ http://127.0.0.1:4000/auth       │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Functions      │ 127.0.0.1:5001 │ http://127.0.0.1:4000/functions  │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Firestore      │ 127.0.0.1:8080 │ http://127.0.0.1:4000/firestore  │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Storage        │ 127.0.0.1:9199 │ http://127.0.0.1:4000/storage    │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Extensions     │ 127.0.0.1:5001 │ http://127.0.0.1:4000/extensions │
+└────────────────┴────────────────┴──────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500, 9150
+┌─────────────────────────┬───────────────┬─────────────────────┐
+│ Extension Instance Name │ Extension Ref │ View in Emulator UI │
+└─────────────────────────┴───────────────┴─────────────────────┘
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
